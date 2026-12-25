@@ -13,6 +13,7 @@ const animes = [
     brutal: false,
     eps: "12/24",
     img: "https://m.media-amazon.com/images/M/MV5BYmJhYjgzYTQtMzMxYi00NTkyLWI2MWItNTgxNjk1NzU0YmQzXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "26%",
     desc: "Bem legal, ele consegue colocar romance sem deixar meloso, trazendo um tema que fica legal de acompanhar, e tem bastante ecchi.",
     genre: "1, 4, 9, 20"
   },
@@ -149,6 +150,7 @@ const animes = [
     brutal: false,
     eps: "03/25", 
     img: "https://m.media-amazon.com/images/M/MV5BZTM2MmRjOTYtMTgwNS00NDUyLTk0Y2YtNTZkMjZkOTE0OTdlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "22%",
     desc: "De maneira alguma é ruim, só não é meu estilo, Slice of Life não me pega tanto, mas é engraçado pelos episódios que assisti.",
     genre: "4, 7, 9"
   },
@@ -183,6 +185,7 @@ const animes = [
     brutal: false,
     eps: "13/26", 
     img: "https://m.media-amazon.com/images/M/MV5BNGFjM2M0MTYtM2IxMi00MWQ0LWIyNTYtMGE0YzAyMjA1N2ZhXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "10%",
     desc: "Vamos lá, o começo é legal, principalmente a comédia entre os dois. Porém, o ponto que mais me pega é a velocidade: o romance é completamente rushado e, depois disso, vira pura melação o resto do tempo. Também tem umas novelas mexicanas com os personagens secundários que são bem chatas e só servem pra deixar algumas partes insuportáveis de assistir.",
     genre: "1, 4, 9, 20"
   },
@@ -200,6 +203,7 @@ const animes = [
     brutal: false,
     eps: "12/12", 
     img: "https://m.media-amazon.com/images/M/MV5BMGFiNzEwNTAtNGQ4Ni00YWZmLWFmNjEtNmZjOGNhMWFhYzgwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "24%",
     desc: "Um Isekai Be Like, porém acho que por conta da protagonista ser criança, você se apega mais a personagem e torce para tudo dar certo com ela.",
     genre: "5, 7, 9, 11"
   },
@@ -217,6 +221,7 @@ const animes = [
     brutal: true,
     eps: "31/31", 
     img: "https://m.media-amazon.com/images/M/MV5BNTQ5NzJjMjgtNDliNC00YTdmLWJiOTQtYWRiMzY4OWU5NGQ3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "29%",
     desc: "É um anime INCRÍVEL. Uma paródia de isekai com a comédia no ponto certo, e a completa quebra de expectativa dos personagens é a melhor parte do anime. O desenrolar também prende bastante, mesmo que cada aventura nova quase nunca leve pra algum lugar de verdade. O ecchi também é na medida certa, sem chegar naquele ponto exagerado, e ainda consegue se encaixar na história. E o Kazuma é muito real, parece que realmente é uma “pessoa” que foi pra um isekai e não um “protagonista”, e isso é o que realmente faz KonoSuba ser tão legal de assistir.",
     genre: "3, 4, 5, 7, 11"
   },
@@ -251,6 +256,7 @@ const animes = [
     brutal: false,
     eps: "13/13", 
     img: "https://m.media-amazon.com/images/M/MV5BZWExYjA3OTAtYzliNC00MWMzLWI1NmYtYWY0MDRhNGIyN2IwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "18%",
     desc: "Isekai/10 Bem legal o estilo artístico trocando entre os mundos. A história é de isekai, não tem como fugir.",
     genre: "2, 5, 7, 11, 15, 20"
   },
@@ -268,6 +274,7 @@ const animes = [
     brutal: true,
     eps: "72/100",
     img: "https://m.media-amazon.com/images/M/MV5BOTczMjM3MDUtYmZjMC00YzZhLWE4ODQtNjg5YWU4NTJjNzY2XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "28%",
     desc: "Segundo melhor isekai que já assisti, muito interessante a ideia, o único defeito é a falta de consequências, mas tirando isso, é muito bom!",
     genre: "2, 5, 7, 11"
   },
@@ -388,6 +395,7 @@ const animes = [
     brutal: false,
     eps: "0/48", 
     img: "https://m.media-amazon.com/images/M/MV5BNjAxMmFjZjgtYjM1ZS00NzdmLTliZDktZmIyMzU5YTBlNDBmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "58%",
     desc: "QUERO LER O MANGÁ ANTES :P",
     genre: "6, 13"
   },
@@ -440,6 +448,7 @@ const animes = [
     brutal: false,
     eps: "12/12", 
     img: "https://m.media-amazon.com/images/M/MV5BODgwMGJkZWEtNzFjMS00OTlkLTg0MjMtMTY5NmFjZmUwMjJjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "36%",
     desc: "Maior decepção até agora. O anime é BOM D+ Mas deixou MUITA coisa sem explicar e preparou TUDO pra 2ª temporada… que nunca vai vir. JÁ FAZ 7 ANOS DO LANÇAMENTO DESSA DESGRAÇA!",
     genre: "3, 4, 7, 20"
   },
@@ -474,6 +483,7 @@ const animes = [
     brutal: false,
     eps: "13/13", 
     img: "https://m.media-amazon.com/images/M/MV5BOGU4NzQ3YzQtOTU4MC00ZGMzLThlOGMtODMzODg3YzM1Mzg2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "22%",
     desc: "Anime de romance genérico, nota genérica, mas o final é (O) e (K) nem OK foi.",
     genre: "1, 4, 9"
   },
@@ -525,6 +535,7 @@ const animes = [
     brutal: false,
     eps: "24/24", 
     img: "https://m.media-amazon.com/images/M/MV5BZGMzZDY0MDUtYzY5OS00NmI0LTlhZmUtZGM2NjVjNjdiNThlXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "14%",
     desc: "Anime MUITO bom, a ideia é boa, a comédia é boa, o romance é no ponto certo, sem acelerar nem focar totalmente, o que é perfeito, e eu não fiquei enjoado vendo, o que é difícil para um Slice of life para mim. (obs. a Komi é muito fofa)",
     genre: "1, 4, 9, 20"
   },
@@ -576,6 +587,7 @@ const animes = [
     brutal: false,
     eps: "13/13", 
     img: "https://m.media-amazon.com/images/M/MV5BZGU4OTdkNjctNTYyYS00M2U4LWE4YjEtZjYzMzVhNmRjYzUzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "53%",
     desc: "Isekai/10 Não foge muito de um isekai normal, porém tem algumas partes que me agradaram mais, como o antigo grupo continuar aparecendo na história, ao invés de simplesmente deixar de existir. Dá um ar de que o mundo não gira só em volta do personagem, mas, de resto, ainda é um isekai bem padrão.",
     genre: "7, 11, 15"
   },
@@ -641,6 +653,7 @@ const animes = [
     brutal: false,
     eps: "12/12", 
     img: "https://m.media-amazon.com/images/M/MV5BNDYxZmY2ZmItZGViMS00ZTUyLWFjOWEtY2UzZDI2NzZhZDc4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "26%",
     desc: "Isekai/10 É boa a ideia do personagem que simplesmente não consegue lutar, mas é bom em todo o resto. Isso leva a história para um lado mais legal, sem cair naquele isekai genérico em que o personagem é SUPER FORTE e derrota todo mundo. Mesmo assim, no geral, ainda não foge tanto do isekai genérico.",
     genre: "2, 7, 11"
   },
@@ -692,6 +705,7 @@ const animes = [
     brutal: true,
     eps: "24/24",
     img: "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSShTomQV1X0sILvFNZ4Hbkeo4xlbCYAZprTQ0P7yJmztjLfcII",
+    bannerPos: "18%",
     desc: "Obviamente o melhor anime de romance que eu já assisti. O drama dele não é aquela coisa forçada, você entende o porquê dela ser assim, e o relacionamento dos dois é criado de um jeito incrível, nada rushado ou forçado, tudo no tempo dela. O filme também é incrível. É o único anime de romance que eu realmente gostei de verdade. (Pena que é muito chato de achar os episódios porque é antigo 😔) (E a nota dele no IMDb é a maior injustiça que eu já vi.)",
     genre: "1, 4, 9, 20",
 
@@ -735,6 +749,7 @@ const animes = [
     brutal: false,
     eps: "13/23",
     img: "https://m.media-amazon.com/images/M/MV5BZTAyNjY5MzAtYWMyNy00MWIyLTk2M2MtYzFhYTYwOWRlNjg0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "20%",
     desc: "Um anime com uma nota no IMDb completamente justa. A história é fraca e praticamente não explicam nada, só jogam informações sem desenvolver direito. As cenas de luta até que são legais, pena que duram uns 10 segundos por episódio. Mas o que realmente derruba o anime é a obsessão por fanservice: ele parece um hentai sem sexo. De 5 em 5 segundos aparece peito ou calcinha na tela. Um pouco de fanservice é esperado em um ecchi, mas aqui é tão exagerado e constante que fica cansativo e praticamente impossível de assistir.",
     genre: "2, 3, 4, 15, 20",
 
@@ -757,6 +772,7 @@ const animes = [
     brutal: false,
     eps: "14/14",
     img: "https://m.media-amazon.com/images/M/MV5BNTQzNGYzNTItNTIzNS00YjQzLTg1ZTctY2M0MDdkZDYwODU2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "26%",
     desc: "Resumo: Desperdício. O anime tinha ideias boas e a comédia começou engraçada, mas, com o passar dos episódios, as piadas foram ficando cada vez mais repetitivas. O romance é simplesmente chato, e o protagonista é lerdo, burro e gado, o que torna difícil acompanhar sem passar raiva. Para completar, as lutas e a história, que deveriam ser os pilares do anime, acabam deixadas de lado e pouco exploradas. Os combates são simples demais, e a história praticamente não se desenvolve, o que é uma pena, porque ela ainda consegue deixar um pouco de curiosidade sobre o que poderia ter sido. Já o ecchi é aceitável: passa um pouco do ponto, mas não chega nem perto de ser extremo como em Maken-ki!.",
     genre: "1, 2, 3, 4, 15, 20"
   },
@@ -774,6 +790,7 @@ const animes = [
     brutal: false,
     eps: "24/36",
     img: "./images/100-girlfriends.jpg",
+    bannerPos: "14%",
     desc: "Que anime incrível!!! É bizarro como ele consegue misturar uma comédia boa com drama e romance. As quebras da quarta parede são bizarramente engraçadas, e é loucura como o anime consegue dar atenção para TODAS as personagens, mesmo sendo tantas. Muito bom, recomendo muito!!!(Obs.: Tem muito ecchi, até demais.)",
     genre: "1, 3, 4, 15, 20"
   },
@@ -791,6 +808,7 @@ const animes = [
     brutal: false,
     eps: "24/24",
     img: "https://m.media-amazon.com/images/M/MV5BMzE3OTk2YmQtZmQ2NS00ZGFjLTlkOWItNmExNjExMWYwOTFhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "29%",
     desc: "Vou falar a real sobre o anime! Ele é legal de assistir, ele sempre deixa ganchos legais para os próximos episódios. As batalhas são até que bonitas, com bastantes efeitos bonitos. A história é bem linear, o que é legal até um certo ponto, porém, o que fica meio chato é a indecisão nas ações e nos motivos dos “vilões” e dos “heróis”. A história dá tanta volta nisso que, no final, nem dá pra saber quem estava realmente certo ou errado. O protagonista, eu achei forte na medida, forte o bastante pra conseguir fazer piadas e fraco o suficiente pra deixar outras pessoas ajudarem. Ele é engraçado, e o jeito dele de tentar dar o foda-se pra tudo, mas não conseguir, sai um pouco do convencional. Com tudo isso, o que eu tenho a dizer é: é um anime legal, não foi exaustivo de assistir, mas sinto que vai ser só mais um anime. Não sinto que vou me lembrar dele, ele não MARCA muito.",
     genre: "4, 5, 7, 15, 17, 20"
   },
@@ -881,6 +899,7 @@ const animes = [
     brutal: false,
     eps: "12/12",
     img: "https://m.media-amazon.com/images/M/MV5BMmY4ZDk3NDktOWMxNS00M2QzLWFhYjMtN2E1ZTVmMDQ5NjIwXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "45%",
     desc: "Achei o anime bem legal. A arte é muito bonita, as paisagens parecem pinturas, só que, às vezes, ele é tão bonito que os personagens não combinam com os cenários kk. A trama dele é muito boa, ele pega mais a parte política e econômica do mundo, e isso é muito legal! Uma das únicas coisas que realmente não gostei no anime foi que o protagonista fica meio jogado. É legal quando um anime não foca só no protagonista, e sim nas pessoas ao redor, porém, nesse caso, o protagonista tem uma evolução quase nula e, por consequência disso, acarreta a segunda coisa, que é o romance. O romance definitivamente não é explorado de maneira satisfatória. Tem algumas cenas raras, mas é só. Sinto que o romance entre os dois tinha um potencial gigante de ser explorado nesses 12 episódios, mas foi deixado meio de escanteio, igual ao protagonista. E, infelizmente, não vai ter segunda temporada, o que é realmente muito triste.",
     genre: "1, 7, 11"
   },
@@ -898,6 +917,7 @@ const animes = [
     brutal: false,
     eps: "12/12",
     img: "https://m.media-amazon.com/images/M/MV5BNjhjMTYyMDMtMmRjOS00MTYwLTgzMTktNGVhOTZiYjBmOWRmXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "63%",
     desc: "Isekai/10 É um Isekai até que legal pra passar o tempo. O protagonista é 200% genérico e overpower, mas as crianças dão um toque a mais de fofura. Ele é totalmente slice of life, mas não chega a ser enrolado. Definitivamente bom pra passar o tempo, e eu não consigo pensar em nenhum ponto realmente negativo.",
     genre: "5, 7, 9, 11"
   },
@@ -992,6 +1012,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BYTY5NWMzNTEtZGIxYS00Yzk4LWE5MmQtYTdmZDVmNzEzYjU3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "66%",
     desc: "???",
     genre: "5, 7, 9"
   },
@@ -1009,6 +1030,7 @@ const animes = [
     brutal: false,
     eps: "13/13",
     img: "https://m.media-amazon.com/images/M/MV5BMTc2MGM2M2EtZGIzNS00ODdhLWJhOWMtZGM1N2I3ZTQ3ZWNkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    bannerPos: "74%",
     desc: "Um anime MUITO divertido de assistir, engraçado o hiperfoco do protagonista em achar os bugs kk, facilmente assistiria mais temporadas, o único problema que realmente me encomendou foi a inconsistência em certas partes que quebra um pouco da imersão, pois ele cria algumas regras do mundo que logo depois são quebradas, mas de resto é um anime muito divertido de assistir.",
     genre: "2, 5, 7, 11"
   },
@@ -1026,6 +1048,7 @@ const animes = [
     brutal: false,
     eps: "0/39",
     img: "https://m.media-amazon.com/images/M/MV5BYTNjOThhZTEtMmQzOC00NmZiLWFiYmItODJlNDM2YTQ4ZTYzXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "16%",
     desc: "???",
     genre: "4, 9, 18, 19"
   },
@@ -1060,6 +1083,7 @@ const animes = [
     brutal: false,
     eps: "13/13",
     img: "https://m.media-amazon.com/images/M/MV5BY2Q0NTNlMTAtZGVkYS00NDU1LThjYzYtZDQ3M2U5NGJiNzhkXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "69%",
     desc: "Um romance MUITO bem escrito. Ele consegue criar uma história ótima em poucos episódios, sem enrolar nem deixar meloso. A relação do protagonista com a mãe dele me emocionou de verdade, e a sinergia dos personagens é incrível: do protagonista com os amigos dele, do protagonista com a Kaoruko... Você sente que é um romance de verdade. É um anime muito emocionante e que eu facilmente reassistiria.",
     genre: "1, 4, 6, 9, 20"
   },
@@ -1077,6 +1101,7 @@ const animes = [
     brutal: false,
     eps: "12/12",
     img: "https://m.media-amazon.com/images/M/MV5BNDg5NDYwODEtN2ViYi00M2YyLWJhZjUtNjE2NTk0YjdkMTA3XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "61%",
     desc: "Que anime... Parece que eu tô assistindo em 10x DE TÃO ACELERADO, MDS. Ele é engraçado, as situações são tão absurdas que realmente tiram umas risadas, só que às vezes ele passa do limite até pra mim 😶. Se você for fresco, não assista, é uma dica. Mas o anime é muito legal, e a história é mais uma desculpa pras piadas do que qualquer outra coisa, mas tá blz 👍.",
     genre: "2, 4, 7, 8, 11"
   },
@@ -1150,6 +1175,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BZDJhNzc2MmItNmEzOC00MWFmLWFjMDctZTFmZGI4YjcwYWVhXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "42%",
     desc: "???",
     genre: "2, 4, 10, 20"
   },
@@ -1184,6 +1210,7 @@ const animes = [
     brutal: false,
     eps: "0/32",
     img: "https://m.media-amazon.com/images/M/MV5BMzcxMjBiNWMtNDBmYi00NmFlLWFlOTctZjlkMzExMWU0YTI5XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "39%",
     desc: "???",
     genre: "1, 4, 10, 15, 20",
     temporadas: [
@@ -1205,6 +1232,7 @@ const animes = [
     brutal: false,
     eps: "0/27",
     img: "https://m.media-amazon.com/images/M/MV5BM2U2NWI3ZTctMjVhZS00NmYzLWI1OWMtYTFmMDlhYTI5ZjczXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "9%",
     desc: "???",
     genre: "1, 6, 9, 20",
     temporadas: [
@@ -1243,6 +1271,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BMWFlODMxNGEtMWU4NS00ZDQyLTk0MzItMWVjZGVjMWEyOWZjXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "26%",
     desc: "???",
     genre: "2, 5, 7, 11",
     temporadas: [
@@ -1290,6 +1319,7 @@ const animes = [
     brutal: false,
     eps: "0/21",
     img: "https://m.media-amazon.com/images/M/MV5BZTNkYjAwMGQtNDMzYy00ODEzLTlhZGMtNmUxNzJiYzU0NjM2XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "24%",
     desc: "???",
     genre: "4, 10",
     temporadas: [
@@ -1328,6 +1358,7 @@ const animes = [
     brutal: false,
     eps: "0/13",
     img: "https://m.media-amazon.com/images/M/MV5BNWIxMjZmNWYtOTJhYS00MzZlLThmMTMtNTgxYmRhYzRjZDZmXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "18%",
     desc: "???",
     genre: "7, 20"
   },
@@ -1345,6 +1376,7 @@ const animes = [
     brutal: false,
     eps: "0/48",
     img: "https://m.media-amazon.com/images/M/MV5BODVhMWE1NjctYjcwMC00MzQwLWI5YzItMTcyMTNiNmE5MTFjXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "26%",
     desc: "???",
     genre: "1, 2, 3, 4, 12, 15, 20",
     temporadas: [
@@ -1368,6 +1400,7 @@ const animes = [
     brutal: false,
     eps: "0/13",
     img: "https://m.media-amazon.com/images/M/MV5BNzkyMWRhYzQtY2VjYS00M2NkLTg4ZmUtODY4ZmY5NGY0MTljXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "37%",
     desc: "???",
     genre: "7"
   },
@@ -1428,6 +1461,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BMGNhM2U4YjAtMTU2ZS00YzEyLWI1MzEtNTg0NTIwYmNkOGYyXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "33%",
     desc: "???",
     genre: "1, 12"
   },
@@ -1445,6 +1479,7 @@ const animes = [
     brutal: false,
     eps: "0/26",
     img: "https://m.media-amazon.com/images/M/MV5BMWZkZDRkMmUtMWFiYi00OTExLWJkNGEtNDU2MDk0MjViYTI3XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "24%",
     desc: "???",
     genre: "4, 10, 20",
     temporadas: [
@@ -1471,6 +1506,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BMTgzM2NkYWMtN2RjYy00NjExLWE2MmYtNGI1ZTUzZjY4ZTIwXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "18%",
     desc: "???",
     genre: "1, 2, 5, 6, 7, 13"
   },
@@ -1488,6 +1524,7 @@ const animes = [
     brutal: false,
     eps: "0/13",
     img: "https://m.media-amazon.com/images/M/MV5BMzM4NzU3ODctYTU2ZC00NDIyLTk0MjktNDI5N2YxZWE3N2ZjXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "12%",
     desc: "???",
     genre: "2, 4, 10"
   },
@@ -1526,6 +1563,7 @@ const animes = [
     brutal: false,
     eps: "0/26",
     img: "https://m.media-amazon.com/images/M/MV5BZWRjNWY5YmItZTFkNS00ZjdiLWJiMWMtODFjYzk1NjU2MWU0XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "24%",
     desc: "???",
     genre: "1, 6, 12, 20",
     temporadas: [
@@ -1571,6 +1609,7 @@ const animes = [
     brutal: false,
     eps: "0/126",
     img: "https://m.media-amazon.com/images/M/MV5BN2UzMmM5NTQtYjUxYy00OWVjLTkwOWMtYzFhOGQxN2VlZjI5XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "26%",
     desc: "???",
     genre: "10, 18",
     temporadas: [
@@ -1593,6 +1632,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BMjFjNzQyNTEtNWZiOS00MzE2LTg1NDUtZmNiNmE0OTIwYzFlXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "55%",
     desc: "???",
     genre: "1, 4, 20"
   },
@@ -1610,6 +1650,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BYjVmZWRjMzYtOGM4Zi00OTM2LTk5N2UtNTliYTM2YWRmYTBkXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "26%",
     desc: "???",
     genre: "4, 20",
     temporadas: [
@@ -1631,6 +1672,7 @@ const animes = [
     brutal: false,
     eps: "0/62",
     img: "https://m.media-amazon.com/images/M/MV5BOGVhMWYyN2MtZDMyMC00MWU3LThhYWYtNGJkMTczZmU3ZGYyXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "24%",
     desc: "???",
     genre: "1, 3, 4, 8, 10, 15, 20",
     temporadas: [
@@ -1653,7 +1695,8 @@ const animes = [
     dropado: false,
     brutal: false,
     eps: "0/13",
-    img: "https://m.media-amazon.com/images/M/MV5BODk1ZTQwYTctMTgzZC00MmQwLWJhMDktMGU0ODI0ZTQ5Y2M5XkEyXkFqcGc@._V1_.jpg",
+    img: "https://media.kitsu.app/anime/poster_images/6789/original.jpg",
+    bannerPos: "29%",
     desc: "???",
     genre: "4, 10"
   },
@@ -1671,6 +1714,7 @@ const animes = [
     brutal: false,
     eps: "0/22",
     img: "https://m.media-amazon.com/images/M/MV5BMDE1NzZlNTUtZWJmYi00ZTUwLTg0MDQtOWIzZmI2MzdiOTk2XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "18%",
     desc: "???",
     genre: "1, 2, 3, 4, 5, 7, 15",
     temporadas: [
@@ -1692,6 +1736,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BOTY0MWU2OTEtNTFkNi00ZDcxLWE4NzItY2RlNGI1YWQ0MjU2XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "29%",
     desc: "???",
     genre: "2, 4, 5, 7, 11"
   },
@@ -1753,6 +1798,7 @@ const animes = [
     brutal: false,
     eps: "0/13",
     img: "https://m.media-amazon.com/images/M/MV5BNjY4MmVhOTItOTU4Mi00N2UxLWFhMGYtNmJkNmIzYzFhYzkxXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "13%",
     desc: "???",
     genre: "4, 5, 7"
   },
@@ -1787,6 +1833,7 @@ const animes = [
     brutal: false,
     eps: "0/25",
     img: "https://m.media-amazon.com/images/M/MV5BOGE0OTk3MmYtZDZmMC00MWRiLTg1MGYtMWEzNWZmNjI2YzEyXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "74%",
     desc: "???",
     genre: "1, 10, 12",
     temporadas: [
@@ -1832,7 +1879,8 @@ const animes = [
     dropado: false,
     brutal: false,
     eps: "0/21",
-    img: "https://m.media-amazon.com/images/M/MV5BOTM5NjNjMGItNGYxZS00YTJiLTlkNjQtNmNjMmU1ZWMxMWM0XkEyXkFqcGc@._V1_.jpg",
+    img: "https://media.kitsu.app/anime/poster_images/8158/original.jpg",
+    bannerPos: "32%",
     desc: "???",
     genre: "1, 4, 20",
     temporadas: [
@@ -1909,6 +1957,7 @@ const animes = [
     brutal: false,
     eps: "0/2",
     img: "https://m.media-amazon.com/images/M/MV5BZGZjYjY1ZmItYzY0ZS00OGFkLTg5ZmYtYzQ5ZmI3NWU2YTZhXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "36%",
     desc: "???",
     genre: "3, 4"
   },
@@ -1926,6 +1975,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BNGUxZDJhZmUtZDBkNS00M2VjLWE4M2ItNGQ2ZWJjMjY3NGI1XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "16%",
     desc: "???",
     genre: "8, 9"
   },
@@ -1985,6 +2035,7 @@ const animes = [
     brutal: false,
     eps: "0/25",
     img: "https://m.media-amazon.com/images/M/MV5BZGVkODQ2MDctOTVkYi00YWYwLWJlMmMtOThlOGMzNTZkYzQ4XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "26%",
     desc: "???",
     genre: "2, 7",
     temporadas: [
@@ -2006,6 +2057,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BMzMyNTdiNDItNmRjYS00MmQ4LWIyOTUtMmZhNWFmYWM2NDFmXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "26%",
     desc: "???",
     genre: "4, 20"
   },
@@ -2023,6 +2075,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BYTMyZGJhNDktMzdkNi00MGY1LWFiMDgtMjhhMzQ2MTQyYWIxXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "29%",
     desc: "???",
     genre: "1, 7"
   },
@@ -2083,6 +2136,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BMmZhMTU0MzQtNjk5YS00NmRkLTk0ZDctY2FhZGI3YjRjMGFmXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "33%",
     desc: "???",
     genre: "1, 4, 7, 10"
   },
@@ -2100,6 +2154,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BODIwYjU3YTItZWZjZS00YTE4LWFiMTctYzU5NjEwZjAyNjFiXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "58%",
     desc: "???",
     genre: "1, 5, 7",
     temporadas: [
@@ -2121,6 +2176,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BYzYzMDM3NGYtZTIwZS00N2UxLWExYzItYmQ1ZTRiOWNjMmYzXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "25%",
     desc: "???",
     genre: "2, 3, 7, 15"
   },
@@ -2138,6 +2194,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BN2RhZTFkZDAtYzM3ZS00ZTEyLThlZTctYTJjNmE1YjQ2NjI1XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "22%",
     desc: "???",
     genre: "7"
   },
@@ -2249,6 +2306,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BNjEwY2M3Y2ItZmU0Mi00ZGU3LWE4MjctZTVlNWFkMTQ4ODgzXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "26%",
     desc: "???",
     genre: "2, 4, 5, 7, 11"
   },
@@ -2266,6 +2324,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BZDUxMWU2NDgtMTRmYS00ZTIyLTkzYTctZTdmYzNjNDVkNTIzXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "13%",
     desc: "???",
     genre: "11"
   },
@@ -2308,6 +2367,7 @@ const animes = [
     brutal: false,
     eps: "0/155",
     img: "https://m.media-amazon.com/images/M/MV5BNmIxNDk4YWItYWE2Ny00ZTdhLWEyODgtZDkxYjY1NzZjMTQ3XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "21%",
     desc: "???",
     genre: "2",
     temporadas: [
@@ -2333,6 +2393,7 @@ const animes = [
     brutal: false,
     eps: "0/52",
     img: "https://m.media-amazon.com/images/M/MV5BYjNjNDBmZjAtMGZiMS00ODBkLWFjYWItZWQ1ZjEwOGNmZDBjXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "24%",
     desc: "???",
     genre: "2, 5, 7, 11",
     temporadas: [
@@ -2377,6 +2438,7 @@ const animes = [
     brutal: false,
     eps: "0/36",
     img: "https://m.media-amazon.com/images/M/MV5BOTEzNzlkYzgtMWNhZS00YTQwLTgxNmEtYWY0YzRhYzQwNTAyXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "32%",
     desc: "???",
     genre: "4",
     temporadas: [
@@ -2485,6 +2547,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BNGIzZDUwNjAtYmFhYS00OTUyLTlmNjItYjYzMmU5YWU4OTkxXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "17%",
     desc: "???",
     genre: "2, 5, 7, 11",
     temporadas: [
@@ -2506,6 +2569,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BMmU2NGE1ZTYtNjk3NS00MDY0LWI3OTctZmZmNmM2ZGMxNTU0XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "14%",
     desc: "???",
     genre: "4, 7, 10"
   },
@@ -2557,6 +2621,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BMmZiNTQxOGQtMWIyYi00MGRkLTliYmYtNmExMDAwNzRlYWQ5XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "30%",
     desc: "???",
     genre: "2, 7, 11",
     temporadas: [
@@ -2578,6 +2643,7 @@ const animes = [
     brutal: false,
     eps: "0/54",
     img: "https://m.media-amazon.com/images/M/MV5BMDg3MGVhNWUtYTQ2NS00ZDdiLTg5MTMtZmM5MjUzN2IxN2I4XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "22%",
     desc: "???",
     genre: "6, 14, 20",
     temporadas: [
@@ -2601,6 +2667,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BM2RmYzM0YTUtMjYzYi00YTZhLTgzNzItOGIwZmQwNThkMzg3XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "24%",
     desc: "???",
     genre: "2, 3, 4, 7, 15"
   },
@@ -2618,6 +2685,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BNmEzNmJiZjgtY2U2OC00NmRiLTg4MDgtNmE3ZGYyMDY3ZTk5XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "32%",
     desc: "???",
     genre: "4, 16, 20"
   },
@@ -2669,6 +2737,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BM2YwNDdjOTktZjY2Yy00NTcxLWEzOTMtMGFlMTdlMzljNTdiXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "50%",
     desc: "???",
     genre: "5, 7, 11, 15"
   },
@@ -2686,6 +2755,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BNzdiNTljZDAtZjIzNS00ZjEwLThmMDUtY2ZlNzA5ZDJmYjZiXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "30%",
     desc: "???",
     genre: "2, 5, 7, 11",
     temporadas: [
@@ -2728,6 +2798,7 @@ const animes = [
     brutal: false,
     eps: "0/22",
     img: "https://m.media-amazon.com/images/M/MV5BMDczOGMzY2MtYzY4Ni00MzJkLTgyMmUtZmIyZTk0ZTFkYzgwXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "57%",
     desc: "???",
     genre: "2, 3, 4, 7, 15",
     temporadas: [
@@ -2749,6 +2820,7 @@ const animes = [
     brutal: false,
     eps: "0/36",
     img: "https://m.media-amazon.com/images/M/MV5BZjQ2MGYyYzgtODlhZi00YjczLWJmZTEtYzIxYWM1NTQ4ZGFlXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "49%",
     desc: "???",
     genre: "4, 5, 7",
     temporadas: [
@@ -2771,6 +2843,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BY2MyY2I2YjItY2Q1Ny00ODUwLWExM2ItNjg2MzVhNGE1MmY5XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "22%",
     desc: "???",
     genre: "5, 7, 11"
   },
@@ -2809,6 +2882,7 @@ const animes = [
     brutal: false,
     eps: "0/60",
     img: "https://m.media-amazon.com/images/M/MV5BNThiMDM2MTktNGMwYi00NTY3LWEyMzQtNDg1NDBlYWIwYTU3XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "28%",
     desc: "???",
     genre: "1, 4, 10, 15",
     temporadas: [
@@ -2833,6 +2907,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BMzUzMWUyZmItNjFhZC00NzlmLWJjYjktZjM1ZWNmODA3ZmEyXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "17%",
     desc: "???",
     genre: "7, 11",
     temporadas: [
@@ -2854,6 +2929,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BZjNhM2I2YTMtYzA1MC00NTljLWJhZjQtY2JmNmZlZjZlMmI0XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "36%",
     desc: "???",
     genre: "1, 4, 20",
     temporadas: [
@@ -2897,7 +2973,8 @@ const animes = [
     dropado: false,
     brutal: false,
     eps: "0/12",
-    img: "https://m.media-amazon.com/images/M/MV5BOWI1MzA5YTMtNDZiYy00M2Q2LTgxNzQtZTE1MGJmMDhhZWI3XkEyXkFqcGc@._V1_.jpg",
+    img: "https://media.kitsu.app/anime/44196/poster_image/large-04fc7c066e52d4d2b9d0217b383597bb.jpeg",
+    bannerPos: "28%",
     desc: "???",
     genre: "4, 19"
   },
@@ -2987,6 +3064,7 @@ const animes = [
     brutal: false,
     eps: "0/37",
     img: "https://m.media-amazon.com/images/M/MV5BYzU3NDM4ZjgtY2UyMi00YTczLTgyNDEtMjBiMDJlOGUxNjcxXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "20%",
     desc: "???",
     genre: "2, 4, 12",
     temporadas: [
@@ -3047,6 +3125,7 @@ const animes = [
     brutal: false,
     eps: "0/13",
     img: "https://m.media-amazon.com/images/M/MV5BODM2ZWRhNDktNmI1MC00NWM2LWE4NDYtYmY3ZTQwMDFlZTlkXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "29%",
     desc: "???",
     genre: "1, 2, 4"
   },
@@ -3080,7 +3159,8 @@ const animes = [
     dropado: false,
     brutal: false,
     eps: "0/12",
-    img: "https://m.media-amazon.com/images/M/MV5BMmQ3NTUzZDktMDRjOC00MDQ0LTk3MjktYjA5MGEzMGI3NGU1XkEyXkFqcGc@._V1_.jpg",
+    img: "https://media.kitsu.app/anime/poster_images/7094/original.png",
+    bannerPos: "29%",
     desc: "???",
     genre: "1, 3, 4, 15, 20"
   },
@@ -3115,6 +3195,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BZDk2MTA1YzItMjBjNy00NjJhLTgzYzktNGYzNmZhMzMwZjE5XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "30%",
     desc: "???",
     genre: "2, 4, 5, 7, 11"
   },
@@ -3149,6 +3230,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BZTliNzUyOGUtMDdiMi00OWZmLTk1YWUtMmVjZmJhZTNjYTdhXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "32%",
     desc: "???",
     genre: "2, 5, 7, 11"
   },
@@ -3166,6 +3248,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BYWQ1YWI3OGItYjY0Yy00N2U4LThmZmMtYzhkOTkwZWJmMmE4XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "22%",
     desc: "???",
     genre: "7"
   },
@@ -3183,6 +3266,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BYzEyZmYzNjctODRmMi00N2NlLWI1MmEtMjM3NzY2OTU5ZWE0XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "9%",
     desc: "???",
     genre: "5, 7",
     temporadas: [
@@ -3204,6 +3288,7 @@ const animes = [
     brutal: false,
     eps: "0/26",
     img: "https://m.media-amazon.com/images/M/MV5BYjZjNmIxYTgtYzdkZC00Yzc5LWI5YTAtZWQ5YWNjZmQ1NTUyXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "4%",
     desc: "???",
     genre: "2, 10, 12, 14"
   },
@@ -3259,6 +3344,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BZGZiOWY1YmYtOTQ4NS00Njg2LTkwNzItMDY5ZjZhOGQyZTQyXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "17%",
     desc: "???",
     genre: "4, 5, 7"
   },
@@ -3276,6 +3362,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BNmJmNDVlMjAtOWU2NC00ZjJkLTg2NmItYmIwNTM5MGZkMTcyXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "24%",
     desc: "???",
     genre: "1, 2, 6, 7, 11"
   },
@@ -3293,6 +3380,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BNzU1NTBhNWMtNzEzNi00NWY3LWE1NmYtYzMzODA3ZmM5ZWQ4XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "70%",
     desc: "???",
     genre: "1, 3, 4"
   },
@@ -3346,6 +3434,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BNjQ2OTQ5ODctMTk2Yi00MGMyLTkwNmMtMGRhYjJkOWIxNTE5XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "32%",
     desc: "???",
     genre: "2, 4, 7, 11"
   },
@@ -3363,6 +3452,7 @@ const animes = [
     brutal: false,
     eps: "0/28",
     img: "https://m.media-amazon.com/images/M/MV5BNTcyODQxZTQtNjBiMi00NWViLTg4YzYtNWIwZTA3ZGJiNmIzXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "24%",
     desc: "???",
     genre: "4, 8, 13, 20",
     temporadas: [
@@ -3451,6 +3541,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BMzY2NjlhMGQtYTJhMy00Nzg0LWIyNWMtNmViMmM2ODA3ZWViXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "22%",
     desc: "???",
     genre: "2, 5, 7, 11"
   },
@@ -3516,6 +3607,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BNjhlNzgwMGItZTg1Yy00MWUzLWE0MDItMGMxMDk2N2Y4NTVjXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "4%",
     desc: "???",
     genre: "1, 3, 4, 10, 20"
   },
@@ -3533,6 +3625,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BY2E2MjQ3YzQtOWJlNy00NzY0LWJjN2UtOGE5MGM1MWY2OWRmXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "14%",
     desc: "???",
     genre: "1, 2, 5, 7, 15"
   },
@@ -3571,6 +3664,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BOTYyYTM5MDMtMWNkNC00Y2E2LTk0NzYtMzQyZWZhMjBjMGRiXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "24%",
     desc: "???",
     genre: "1, 5, 7, 11"
   },
@@ -3588,6 +3682,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BYThlYjExZmMtMzVlNy00ZjkwLWEyMTAtMTQ4OTNhMWJjMTczXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "29%",
     desc: "???",
     genre: "4, 20"
   },
@@ -3605,6 +3700,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BM2NiOTMzNzEtY2I5My00NWZkLWI1ZGUtYWZkOTczZTk5YmQzXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "70%",
     desc: "???",
     genre: "1, 4, 10, 15, 20",
     temporadas: [
@@ -3647,6 +3743,7 @@ const animes = [
     brutal: false,
     eps: "0/26",
     img: "https://m.media-amazon.com/images/M/MV5BZjMyYmExYWItYWY2Yi00ZDEyLTgwYTctN2RjMzkxMWIxOWE3XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "20%",
     desc: "???",
     genre: "1, 4, 20"
   },
@@ -3702,6 +3799,7 @@ const animes = [
     brutal: false,
     eps: "0/24",
     img: "https://m.media-amazon.com/images/M/MV5BOWRlZDA5YjUtNjk3MC00YjRkLWEyYTUtM2ExYWUwNDRlN2UxXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "66%",
     desc: "???",
     genre: "2, 10, 11, 12"
   },
@@ -3753,6 +3851,7 @@ const animes = [
     brutal: false,
     eps: "0/85",
     img: "https://m.media-amazon.com/images/M/MV5BM2E5YTk1YTQtZWQyMi00MTVhLThmMDktY2QyZmJhZGRkMGUxXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "37%",
     desc: "???",
     genre: "5, 6, 7, 14",
     temporadas: [
@@ -3781,6 +3880,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BOTRhMmEwMmQtNDllNS00YTE2LTgwMDMtOTJhNzY2ZDkzZTliXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "33%",
     desc: "???",
     genre: "5, 7"
   },
@@ -3798,6 +3898,7 @@ const animes = [
     brutal: false,
     eps: "0/50",
     img: "https://m.media-amazon.com/images/M/MV5BZDkwNjc0NWEtNzJlOC00N2YwLTk4MjktZGFlZDE2Y2QzOWI0XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "5%",
     desc: "???",
     genre: "2, 4, 10",
     temporadas: [
@@ -3824,6 +3925,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BN2Q4MzE3NDktOTkxZi00OWVlLWJiZTYtYTVmNjlkZDQ0MjRmXkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "14%",
     desc: "???",
     genre: "1, 4, 10, 20"
   },
@@ -3841,6 +3943,7 @@ const animes = [
     brutal: false,
     eps: "0/12",
     img: "https://m.media-amazon.com/images/M/MV5BNjc0NTg1ZTYtODViMi00NzI4LThkZjctMTEyOGJiMjhkYWY1XkEyXkFqcGc@._V1_.jpg",
+    bannerPos: "37%",
     desc: "???",
     genre: "5, 7"
   },

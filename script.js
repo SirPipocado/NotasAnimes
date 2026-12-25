@@ -75,7 +75,7 @@ function renderizar(lista) {
       }
 
       <div class="banner-container">
-        <img class="banner" src="${anime.img}">
+        <img class="banner" src="${imagemNoTamanho(anime.img, 260)}">
         <span class="classificacao-selo" data-classificacao="${["L", "10", "12", "14", "16", "18"].includes(String(anime.classificacao ?? "").toUpperCase()) ? String(anime.classificacao).toUpperCase() : "?"}" title="Classificação indicativa: ${anime.classificacao ?? "Não informada"}${anime.classificacaoEstimada ? " (estimativa, não oficial)" : ""}">
           ${["L", "10", "12", "14", "16", "18"].includes(String(anime.classificacao ?? "").toUpperCase()) ? String(anime.classificacao).toUpperCase() : "?"}
         </span>
@@ -472,6 +472,16 @@ const bibliotecaGeneros = {
   20: "Escolar"
 };
 
+// Pede ao servidor do IMDb a imagem já no tamanho em que ela vai aparecer.
+// Encolher um pôster gigante no navegador deixa a imagem serrilhada.
+function imagemNoTamanho(url, largura) {
+  const larguraReal = Math.round(largura * (window.devicePixelRatio || 1));
+  return url.replace(
+    /^(https:\/\/m\.media-amazon\.com\/images\/M\/.+?\._V1_).*\.jpg$/,
+    `$1QL90_SX${larguraReal}_.jpg`
+  );
+}
+
 function abrirModal(nomeAnime) {
   if (!nomeAnime) return;
 
@@ -483,7 +493,9 @@ function abrirModal(nomeAnime) {
   
   if (!modal || !content) return;
   
-  document.getElementById("modalHeader").style.backgroundImage = `url('${anime.img}')`;
+  const header = document.getElementById("modalHeader");
+  header.style.backgroundImage = `url("${imagemNoTamanho(anime.img, 550)}")`;
+  header.style.backgroundPosition = `center ${anime.bannerPos || "center"}`;
   document.getElementById("modalTitle").innerText = anime.nome;
   
   const descElement = document.getElementById("modalDesc");
