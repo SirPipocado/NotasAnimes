@@ -3297,23 +3297,22 @@ const animes = [
     genre: "1, 3, 4"
   },
 
-  // VAGA: troque os dados abaixo pelos do anime novo
   {
-    nome: "???",
-    classificacao: "14",
+    nome: "Kodomo no Jikan",
+    classificacao: "16",
     classificacaoEstimada: true,
     nota: null,
-    imdb: null,
-    MyAnimeList: null,
+    imdb: 6.6,
+    MyAnimeList: 6.7,
     dublado: false,
     finalizado: false,
     emLancamento: false,
     dropado: false,
     brutal: false,
     eps: "0/12",
-    img: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='300'/%3E",
+    img: "https://m.media-amazon.com/images/M/MV5BODJiYmFjN2EtZDM1NC00MjdlLTgyOWMtMDJjZmU2MzcyMTA1XkEyXkFqcGc@._V1_.jpg",
     desc: "???",
-    genre: ""
+    genre: "3, 4"
   },
 
   {
