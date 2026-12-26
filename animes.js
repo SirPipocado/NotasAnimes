@@ -3605,6 +3605,7 @@ const animes = [
     dropado: false,
     brutal: false,
     eps: "0/12",
+    lancamento: "2007-10-12",
     img: "https://m.media-amazon.com/images/M/MV5BODJiYmFjN2EtZDM1NC00MjdlLTgyOWMtMDJjZmU2MzcyMTA1XkEyXkFqcGc@._V1_.jpg",
     desc: "???",
     genre: "3, 4"
