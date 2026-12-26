@@ -552,7 +552,6 @@ function abrirModal(nomeAnime) {
   
   const header = document.getElementById("modalHeader");
   header.style.backgroundImage = `url("${imagemNoTamanho(anime.img, 550)}")`;
-  header.style.backgroundPosition = `center ${anime.bannerPos || "center"}`;
   document.getElementById("modalTitle").innerText = anime.nome;
   
   const descElement = document.getElementById("modalDesc");
