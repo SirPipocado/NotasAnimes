@@ -131,10 +131,6 @@ function renderizar(lista) {
             ${anime.proxima ? `(${anime.proxima})` : ""}
           </div>
 
-          <div>
-            📅 ${formatarData(anime.lancamento)}
-          </div>
-
         </div>
 
         <div class="desc">
