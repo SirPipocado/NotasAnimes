@@ -128,6 +128,11 @@ function renderizar(lista) {
                 ? anime.eps.split("/")[0] + "/?"
                 : anime.eps
             }
+            ${anime.proxima ? `(${anime.proxima})` : ""}
+          </div>
+
+          <div>
+            📅 ${formatarData(anime.lancamento)}
           </div>
 
         </div>
@@ -176,6 +181,32 @@ function atualizarTextoGeneros() {
   genreTriggerText.textContent =
     `${selecionados.length} Gêneros`;
 }
+
+// Média entre IMDb e MyAnimeList (se só tiver uma das notas, usa ela)
+function mediaCuradores(anime) {
+  const notas = [anime.imdb, anime.MyAnimeList].filter(nota => nota > 0);
+  return notas.length
+    ? notas.reduce((soma, nota) => soma + nota, 0) / notas.length
+    : 0;
+}
+
+
+function totalEpisodios(anime) {
+  return parseInt((anime.eps || "").split("/")[1]) || 0;
+}
+
+
+// "L" (livre) conta como 0
+function idadeMinima(anime) {
+  return parseInt(anime.classificacao) || 0;
+}
+
+
+// "2022-01-09" -> "09/01/2022"
+function formatarData(data) {
+  return data ? data.split("-").reverse().join("/") : "--/--/----";
+}
+
 
 function filtrarEOrdenar() {
 
@@ -268,28 +299,54 @@ function filtrarEOrdenar() {
     );
 
   } else if (
-    ordenacaoSelecionada === "imdb"
+    ordenacaoSelecionada === "curadores"
   ) {
 
     resultado.sort(
       (a, b) =>
-        (b.imdb || 0) - (a.imdb || 0)
+        mediaCuradores(b) - mediaCuradores(a)
     );
 
   } else if (
-    ordenacaoSelecionada === "myAnimeList"
+    ordenacaoSelecionada === "episodios"
   ) {
 
     resultado.sort(
       (a, b) =>
-        (b.MyAnimeList || 0) -
-        (a.MyAnimeList || 0)
+        totalEpisodios(b) - totalEpisodios(a)
+    );
+
+  } else if (
+    ordenacaoSelecionada === "idade"
+  ) {
+
+    resultado.sort(
+      (a, b) =>
+        idadeMinima(a) - idadeMinima(b)
+    );
+
+  } else if (
+    ordenacaoSelecionada === "lancamento"
+  ) {
+
+    resultado.sort(
+      (a, b) =>
+        (a.lancamento || "").localeCompare(b.lancamento || "")
     );
   }
 
 
   if (!ordemCrescente) {
     resultado.reverse();
+  }
+
+
+  // Animes sem data de lançamento ficam sempre no final
+  if (ordenacaoSelecionada === "lancamento") {
+    resultado.sort(
+      (a, b) =>
+        Number(!a.lancamento) - Number(!b.lancamento)
+    );
   }
 
 
@@ -541,6 +598,7 @@ document.getElementById("modalGridInfo").innerHTML = `
     <div>⭐ Nota IMDB: ${anime.imdb > 0 ? anime.imdb.toFixed(1) : "-.-"}</div>
     <div>🎙️ Áudio: ${anime.dublado ? "Dublado" : "Legendado"}</div>
     <div>⭐ Nota MyAnimeList: ${anime.MyAnimeList > 0 ? anime.MyAnimeList.toFixed(1) : "-.-"}</div>
+    <div>📅 Lançamento: ${formatarData(anime.lancamento)}</div>
     
     <div class="progress-container">
       <div class="progress-labels">
